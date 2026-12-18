@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KHTN StudyHub — Trọn bộ Web học tập & Tài liệu KHTN 9
 
 Hệ thống học tập, ôn luyện lý thuyết (Flashcard 3D), thực hành bài tập (Trắc nghiệm, Đúng/Sai, Tự luận), kiểm tra bài cũ và thi thử môn Khoa học Tự nhiên lớp 9 (theo CTGDPT 2018: đkc 25°C, 1 bar → 1 mol khí = 24,79 lít).
@@ -65,3 +66,6 @@ KHTN-StudyHub/
 * `GET /api/exams/history` — Lấy lịch sử thi thử (lưu tối đa 40 lượt gần nhất)
 * `GET /api/progress`, `POST /api/progress` — Đọc/ghi tiến độ bài học & flashcard
 * `GET /api/notes`, `POST /api/notes`, `DELETE /api/notes/{id}` — Quản lý sổ tay ghi chú cá nhân
+=======
+# web_hoa9
+>>>>>>> a15a356d28fe7068ebc8dd2889974f2a22739128
